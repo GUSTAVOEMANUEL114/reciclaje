@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página Animada</title>
+  <style>
+ 
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+      color: #333;
+      text-align: center;
+      padding: 50px 20px;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+      animation: slideDown 1s ease-out;
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-bottom: 40px;
+      opacity: 0;
+      animation: fadeInText 2s ease forwards;
+      animation-delay: 1s;
+    }
+
+    .image-container {
+      overflow: hidden;
+      display: inline-block;
+      border-radius: 10px;
+      margin-bottom: 40px;
+    }
+
+    .zoom-img {
+      width: 300px;
+      transition: transform 0.5s ease;
+    }
+
+    .zoom-img:hover {
+      transform: scale(1.1);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background-color: #6a11cb;
+      background-image: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+      color: white;
+      font-size: 1em;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #666;
+    }
+
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+      /* EJEMPLO A DAR */
+    @keyframes slideDown {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeInText {
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Bienvenido a Mi Página</h1>
+  <p>ESTE ES EL PRIMER EJEMPLO QUE QUIERO DAR</p>
+
+  <div class="image-container">
+    <img src="imagen.png" alt="Imagen de ejemplo" class="zoom-img">
+  </div>
+
+  <br>
+
+  <a href="#" class="btn">Haz clic aquí</a>
+
+  <footer>
+    <p>&copy; 2025 - TuNombre. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>

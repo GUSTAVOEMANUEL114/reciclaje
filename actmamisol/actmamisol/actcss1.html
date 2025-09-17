@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejemplo de CSS</title>
+  <style>
+    /* 1. Estructura de CSS */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #52f3ff;
+      background-image: url('https://via.placeholder.com/1200x800');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #333;
+      padding: 20px;
+    }
+
+    /* 2. Título centrado, negritas, itálica y subrayado */
+    h1 {
+      text-align: center;
+      font-weight: bold;
+      font-style: italic;
+      text-decoration: underline;
+      color: #2c3e50;
+    }
+
+    /* 3. Lista enumerada */
+    ol {
+      background-color: #fff;
+      padding: 15px;
+      border: 1px solid #ccc;
+    }
+
+    /* 4. Lista desordenada */
+    ul {
+      background-color: #fff;
+      padding: 15px;
+      border: 1px solid #ccc;
+    }
+
+    /* 5. Lista de definición */
+    dl {
+      background-color: #fff;
+      padding: 15px;
+      border: 1px solid #ccc;
+    }
+
+    dt {
+      font-weight: bold;
+    }
+
+    dd {
+      margin-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    /* 6. Párrafos */
+    .center {
+      text-align: center;
+    }
+
+    .left {
+      text-align: left;
+    }
+
+    .right {
+      text-align: right;
+    }
+
+    .justify {
+      text-align: justify;
+    }
+
+    /* 7. Tabla con texto centrado */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 10px;
+    }
+
+    /* 8. Tabla con colores e imágenes de fondo */
+    .tabla-colorida th {
+      background-color: #3498db;
+      color: white;
+    }
+
+    .tabla-colorida td {
+      background-image: url('https://via.placeholder.com/100');
+      background-size: cover;
+      color: white;
+    }
+
+    /* 10. Imagenes: tamaño, movimiento (hover), centrado */
+    .imagen {
+      display: block;
+      margin: 20px auto;
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .imagen:hover {
+      transform: scale(1.1) rotate(5deg);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Ejemplo de Formato CSS</h1>
+
+  <h2>3. Lista Enumerada</h2>
+  <ol>
+    <li>Elemento uno</li>
+    <li>Elemento dos</li>
+    <li>Elemento tres</li>
+  </ol>
+
+  <h2>4. Lista Desordenada</h2>
+  <ul>
+    <li>Elemento A</li>
+    <li>Elemento B</li>
+    <li>Elemento C</li>
+  </ul>
+
+  <h2>5. Lista de Definición</h2>
+  <dl>
+    <dt>HTML</dt>
+    <dd>Lenguaje de marcado para la web.</dd>
+    <dt>CSS</dt>
+    <dd>Lenguaje de estilos para páginas web.</dd>
+  </dl>
+
+  <h2>6. Párrafos</h2>
+  <p class="center">Este párrafo está centrado.</p>
+  <p class="left">Este párrafo está alineado a la izquierda.</p>
+  <p class="right">Este párrafo está alineado a la derecha.</p>
+  <p class="justify">Este párrafo está justificado. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque vehicula justo nec sem commodo, nec cursus lorem interdum.</p>
+
+  <h2>7. Tabla con texto centrado</h2>
+  <table>
+    <tr>
+      <th>Nombre</th>
+      <th>Edad</th>
+      <th>Ciudad</th>
+    </tr>
+    <tr>
+      <td>Ana</td>
+      <td>25</td>
+      <td>Madrid</td>
+    </tr>
+    <tr>
+      <td>Carlos</td>
+      <td>30</td>
+      <td>Barcelona</td>
+    </tr>
+  </table>
+
+  <h2>8. Tabla con colores e imágenes de fondo</h2>
+  <table class="tabla-colorida">
+    <tr>
+      <th>Producto</th>
+      <th>Precio</th>
+    </tr>
+    <tr>
+      <td>Zapatos</td>
+      <td>$50</td>
+    </tr>
+    <tr>
+      <td>Camisa</td>
+      <td>$30</td>
+    </tr>
+  </table>
+
+  <h2>10. Imagenes con estilo</h2>
+  <img src="https://via.placeholder.com/300x200" alt="Ejemplo de Imagen" class="imagen">
+
+</body>
+</html>

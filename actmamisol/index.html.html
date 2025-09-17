@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recicla Ya | ¿Por qué reciclar?</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --verde-oscuro: #04502a;
+      --verde-claro: #a6f3c4;
+      --fondo: #f6fff9;
+      --texto: #222;
+      --blanco: #ffffff;
+      --gris-claro: #f0f0f0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--fondo);
+      color: var(--texto);
+    }
+
+    nav {
+      background-color: var(--blanco);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--verde-oscuro);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: var(--texto);
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: var(--verde-oscuro);
+    }
+
+    .section {
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 80vh;
+    }
+
+    .titulo-animado {
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--verde-oscuro);
+      margin-bottom: 40px;
+      text-align: center;
+      opacity: 0;
+      animation: fadeSlideIn 1s ease-out forwards;
+    }
+
+    @keyframes fadeSlideIn {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card {
+      background-color: var(--blanco);
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+      overflow: hidden;
+      max-width: 400px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+      color: var(--verde-oscuro);
+    }
+
+    .card-content p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: var(--verde-oscuro);
+      color: var(--blanco);
+      border: none;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #036c34;
+    }
+
+    footer {
+      background-color: var(--gris-claro);
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #444;
+    }
+
+    @media (max-width: 600px) {
+      .titulo-animado {
+        font-size: 2rem;
+      }
+
+      .card {
+        max-width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Recicla Ya</div>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="inforeciclaje.html">Información</a></li>
+    </ul>
+  </nav>
+
+  <section class="section">
+    <h1 class="titulo-animado">¿Por qué reciclar?</h1>
+
+    <div class="card">
+      <img src="imagendelmenu.png" alt="Reciclaje en acción">
+      <div class="card-content">
+        <h3>Impacto Positivo</h3>
+        <p>Descubre el impacto positivo del reciclaje en nuestras comunidades y el planeta. Cada acción cuenta para un futuro más limpio y sostenible.</p>
+        <a href="inforeciclaje.html" class="btn">Conoce más</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Recicla Ya | Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>

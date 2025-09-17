@@ -1,0 +1,12 @@
+<img class= "imagen" src="imagen.png" alt="description">
+ 
+,imagen{
+    width:300px
+    margin: 20px auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.imagen.hover{
+    transform: scale(1.1);
+}

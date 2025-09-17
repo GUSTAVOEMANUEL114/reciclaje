@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Transformando Nuestro Entorno</title>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #dbfdd7;
+            color: #222;
+            line-height: 1.6;
+            padding-left: 250px;
+            min-height: 100vh;
+            transition: background-color 0.3s ease;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 230px;
+            height: 100%;
+            background: linear-gradient(180deg, #0c8346 0%, #065f38 100%);
+            padding: 1.5rem 1.2rem;
+            overflow-y: auto;
+            box-shadow: 3px 0 12px rgba(0,0,0,0.15);
+            z-index: 100;
+            border-top-right-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        nav h2 {
+            color: #e0ffe9;
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #4ade80;
+            padding-bottom: 0.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            margin-bottom: 1rem;
+        }
+
+        nav a {
+            color: #d1fae5;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            display: block;
+            padding: 0.5rem 0.8rem;
+            border-radius: 8px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav a:hover, nav a:focus {
+            background-color: #166534;
+            color: #f0fdf4;
+            box-shadow: inset 5px 0 0 0 #a7f3d0;
+            outline: none;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 2rem auto 3rem auto;
+            padding: 0 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr; /* Aquí cambié a una columna */
+            gap: 2rem;
+        }
+
+        h1 {
+            grid-column: 1 / -1;
+            color: #065f38;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2.6rem;
+            letter-spacing: 1.5px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            background: linear-gradient(145deg, #ffffff, #e0f7ec);
+            border-radius: 20px;
+            padding: 2rem 2.5rem;
+            box-shadow:
+                8px 8px 15px rgba(163, 177, 198, 0.6),
+                -8px -8px 15px rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        section:hover {
+            transform: translateY(-10px);
+            box-shadow:
+                12px 12px 25px rgba(163, 177, 198, 0.8),
+                -12px -12px 25px rgba(255, 255, 255, 0.9);
+        }
+
+        section h2 {
+            color: #0f5132;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            font-size: 1.7rem;
+            letter-spacing: 0.03em;
+        }
+
+        section p {
+            font-size: 1.1rem;
+            color: #334155;
+            margin-bottom: 1.3rem;
+            text-align: justify;
+            line-height: 1.5;
+            flex-grow: 1;
+        }
+
+        ul {
+            list-style: inside disc;
+            color: #475569;
+            font-size: 1.05rem;
+            margin-left: 1.2rem;
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        a img {
+            max-width: 280px;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 8px 20px rgba(22, 101, 52, 0.3);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+            cursor: pointer;
+            border: 3px solid #0f5132;
+            background-color: #d1fae5;
+        }
+
+        a img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 14px 30px rgba(22, 101, 52, 0.5);
+        }
+
+        @media (max-width: 720px) {
+            body {
+                padding-left: 0;
+                background-color: #f9fafb;
+            }
+
+            nav {
+                position: relative;
+                width: 100%;
+                height: auto;
+                box-shadow: none;
+                padding: 1rem 1rem 0.5rem 1rem;
+                border-radius: 0;
+                display: flex;
+                justify-content: center;
+            }
+
+            nav ul {
+                display: flex;
+                gap: 1.2rem;
+                overflow-x: auto;
+                padding-bottom: 0.5rem;
+                margin: 0;
+            }
+
+            nav li {
+                margin-bottom: 0;
+            }
+
+            nav a {
+                padding: 0.4rem 0.8rem;
+                font-size: 0.95rem;
+                border-radius: 12px;
+                white-space: nowrap;
+            }
+
+            main {
+                padding: 1rem 1rem 2rem 1rem;
+                grid-template-columns: 1fr;
+                max-width: 600px;
+            }
+
+            section {
+                padding: 1.5rem 1.8rem;
+                border-radius: 15px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+                margin-bottom: 2rem;
+            }
+
+            a img {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav aria-label="Navegación de reciclaje y comunidad">
+        <h2>Temas</h2>
+        <ul>
+            <li><a href="#importancia">Importancia del Reciclaje</a></li>
+            <li><a href="#tipos">Tipos de Residuos</a></li>
+            <li><a href="#reutilizacion">Reutilización Creativa</a></li>
+            <li><a href="#comunidad">Acción Comunitaria</a></li>
+            <li><a href="#educacion">Educación Ambiental</a></li>
+            <li><a href="#beneficios">Beneficios del Reciclaje</a></li>
+            <li><a href="#reduce">Reduce, Reutiliza y Recicla</a></li>
+            <li><a href="#consejos">Consejos Prácticos</a></li>
+            <li><a href="#reflexion">Reflexión Final</a></li>
+            <li><a href="index.html">VOLVER AL MENU</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Transformando Nuestro Entorno</h1>
+
+        <section id="importancia">
+            <h2>Importancia del Reciclaje</h2>
+            <p>El reciclaje permite reducir la cantidad de residuos que generamos y conservar los recursos naturales. Es una acción clave para combatir la contaminación y promover un desarrollo sostenible.</p>
+            <a href="#"><img src="reciclaje.png" alt="Importancia del reciclaje" /></a>
+        </section><br><br><br>
+
+        <section id="tipos">
+            <h2>Tipos de Residuos</h2>
+            <p>Clasificar los residuos es fundamental para reciclar correctamente. Existen residuos orgánicos, inorgánicos reciclables, inorgánicos no reciclables y peligrosos.</p>
+            <ul>
+                <li>Orgánicos: restos de comida, hojas.</li>
+                <li>Inorgánicos reciclables: plástico, vidrio, papel.</li>
+                <li>No reciclables: papel higiénico, pañales.</li>
+            </ul>
+            <a href="#"><img src="residuos.jpg" alt="Tipos de residuos" /></a>
+        </section><br><br><br>
+
+        <section id="reutilizacion">
+            <h2>Reutilización Creativa</h2>
+            <p>Reutilizar materiales promueve la creatividad y disminuye la necesidad de fabricar nuevos productos. Botellas, cajas o ropa vieja pueden tener una segunda vida útil.</p>
+            <a href="#"><img src="reutilizar.jpg" alt="Reutilización creativa" /></a>
+        </section><br><br><br><br><br>
+
+        <section id="comunidad">
+            <h2>Acción Comunitaria</h2>
+            <p>La participación de la comunidad es esencial para lograr un entorno limpio y saludable. Campañas de limpieza, talleres de reciclaje y ferias ecológicas son formas de involucrarse.</p>
+            <a href="#"><img src="comunidad.jpg" alt="Acción comunitaria" /></a>
+        </section><br><br><br><br><br>
+
+        <section id="educacion">
+            <h2>Educación Ambiental</h2>
+            <p>Fomentar la conciencia ambiental desde temprana edad es clave. La educación ambiental enseña el valor de cuidar nuestro entorno y adoptar hábitos sostenibles.</p>
+            <a href="#"><img src="educacion.PNG" alt="Educación ambiental" /></a>
+        </section><br><br><br><br><br>
+
+        <section id="beneficios">
+            <h2>Beneficios del Reciclaje</h2>
+            <ul>
+                <li>Reducción de la contaminación.</li>
+                <li>Conservación de recursos naturales.</li>
+                <li>Disminución del cambio climático.</li>
+                <li>Generación de empleo verde.</li>
+            </ul>
+            <a href="#"><img src="beneficios.PNG" alt="Beneficios del reciclaje" /></a>
+        </section><br><br><br>
+
+        <section id="reduce">
+            <h2>Reduce, Reutiliza y Recicla</h2>
+            <p>Los 3R son la base de una vida más sustentable. Reducir el consumo, reutilizar materiales y reciclar adecuadamente ayudan a minimizar nuestro impacto ambiental.</p>
+            <a href="#"><img src="3r.PNG" alt="Reduce, Reutiliza, Recicla" /></a>
+        </section><br><br><br><br><br>
+
+        <section id="consejos">
+            <h2>Consejos Prácticos</h2>
+            <ul>
+                <li>Usa bolsas reutilizables.</li>
+                <li>Evita productos con exceso de embalaje.</li>
+                <li>Apaga luces y dispositivos no utilizados.</li>
+                <li>Involucra a tu familia en actividades ecológicas.</li>
+            </ul>
+            <a href="#"><img src="consejos.PNG" alt="Consejos ecológicos" /></a>
+        </section><br><br><br><br><br>
+
+        <section id="reflexion">
+            <h2>Reflexión Final</h2>
+            <p>Cuidar el planeta es responsabilidad de todos. A través del reciclaje, la educación y la acción colectiva, podemos transformar nuestro entorno en un lugar más limpio, justo y sostenible.</p>
+            <a href="#"><img src="reflexion.jpg" alt="Reflexión ambiental" /></a>
+        </section>
+    </main>
+</body>
+</html>
